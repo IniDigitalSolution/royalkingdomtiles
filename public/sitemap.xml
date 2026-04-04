@@ -217,32 +217,9 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
-  <url>
-    <loc>https://www.royalkingdomtiles.com/chennai/products/economy</loc>
-    <lastmod>2024-12-16</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
 
-  <!-- About, Gallery, Contact -->
-  <url>
-    <loc>https://www.royalkingdomtiles.com/chennai/about</loc>
-    <lastmod>2024-12-16</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://www.royalkingdomtiles.com/chennai/gallery</loc>
-    <lastmod>2024-12-16</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://www.royalkingdomtiles.com/chennai/contact</loc>
-    <lastmod>2024-12-16</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
+
+  <!-- About, Gallery, Contact (use SEO-friendly URLs above, not /chennai/* duplicates) -->
   <url>
     <loc>https://www.royalkingdomtiles.com/chennai/where-to-buy</loc>
     <lastmod>2024-12-16</lastmod>

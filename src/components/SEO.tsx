@@ -216,7 +216,17 @@ export const SEO: React.FC<SEOProps> = ({
   const finalTitle = title || pageMeta[normalizedPath]?.title || defaultTitle;
   const finalDescription = description || pageMeta[normalizedPath]?.description || defaultDescription;
   const finalKeywords = keywords || defaultKeywords;
-  const canonicalUrl = `https://${domain}${location.pathname}`;
+
+  // Canonical URL mapping: redirect duplicate Chennai paths to SEO-friendly equivalents
+  const canonicalMap: Record<string, string> = {
+    '/chennai/contact': '/contact-cool-roof-tiles-dealer-chennai',
+    '/chennai/about': '/about-cool-roof-tiles-dealer-chennai',
+    '/chennai/gallery': '/cool-roof-tiles-gallery-chennai',
+    '/chennai/tiles': '/roof-tiles-products-chennai',
+    '/chennai': '/',
+  };
+  const canonicalPath = canonicalMap[normalizedPath] || location.pathname;
+  const canonicalUrl = `https://${domain}${canonicalPath}`;
 
   useEffect(() => {
     // Update document title

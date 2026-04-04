@@ -194,7 +194,7 @@ export const FEATURED_PRODUCTS: FeaturedProduct[] = [
       { icon: 'calendar', title: 'Extended 15 Year Lifespan' },
     ],
     specifications: [
-      { feature: 'Color', details: 'Premium White, Bottom Grey' },
+      { feature: 'Color', details: 'Premium White Top, Bottom White' },
       { feature: 'Size', details: '12 inch × 12 inch (305mm x 305mm approx.)' },
       { feature: 'Total Thickness', details: '18mm (±1mm)' },
       { feature: 'Top Layer Material', details: 'Premium SRI White Minerals' },
@@ -394,7 +394,7 @@ export const FEATURED_PRODUCTS: FeaturedProduct[] = [
       { icon: 'calendar', title: 'Premium 20 Year Warranty' },
     ],
     specifications: [
-      { feature: 'Color', details: 'Ultra White, Premium Grey Base' },
+      { feature: 'Color', details: 'Ultra White Top, Premium White Base' },
       { feature: 'Size', details: '12 inch × 12 inch (305mm x 305mm approx.)' },
       { feature: 'Total Thickness', details: '20mm (±1mm)' },
       { feature: 'Top Layer Material', details: 'Ultra-Premium SRI Minerals' },
