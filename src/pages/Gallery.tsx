@@ -10,24 +10,24 @@ interface GalleryImage {
 
 const GALLERY_IMAGES: GalleryImage[] = [
   // Cool Roof Tiles
-  { id: 1, url: '/Products/Cool_Roof_Tiles_in_Chennai_Sliver.jpg', title: 'Silver Plus - Cool Roof', category: 'Cool Roof Tiles' },
-  { id: 2, url: '/Products/Cooling_Tiles_Price_in_Chennai-GOLD.jpg', title: 'Gold - Cool Roof', category: 'Cool Roof Tiles' },
-  { id: 3, url: '/Products/Cooling_Roof_Tiles_in_Chennai-Elite%20Sliver.jpg', title: 'Elite Silver - Cool Roof', category: 'Cool Roof Tiles' },
-  { id: 4, url: '/Products/White_Cooling_Roof_Tiles_in_Chennai-Elite%20Gold.jpg', title: 'Elite Gold - Cool Roof', category: 'Cool Roof Tiles' },
+  { id: 1, url: '/Products/Cool_Roof_Tiles_in_Chennai_Sliver.webp', title: 'Silver Plus - Cool Roof', category: 'Cool Roof Tiles' },
+  { id: 2, url: '/Products/Cooling_Tiles_Price_in_Chennai-GOLD.webp', title: 'Gold - Cool Roof', category: 'Cool Roof Tiles' },
+  { id: 3, url: '/Products/Cooling_Roof_Tiles_in_Chennai-Elite%20Sliver.webp', title: 'Elite Silver - Cool Roof', category: 'Cool Roof Tiles' },
+  { id: 4, url: '/Products/White_Cooling_Roof_Tiles_in_Chennai-Elite%20Gold.webp', title: 'Elite Gold - Cool Roof', category: 'Cool Roof Tiles' },
 
   // Vitrified Cool Roof Tiles
-  { id: 5, url: '/Products/Blue.png', title: 'Blue - Vitrified Cool Roof', category: 'Vitrified Cool Roof Tiles' },
-  { id: 6, url: '/Products/IVORY-image1.png', title: 'Ivory - Vitrified Cool Roof', category: 'Vitrified Cool Roof Tiles' },
-  { id: 7, url: '/Products/Pink.png', title: 'Pink - Vitrified Cool Roof', category: 'Vitrified Cool Roof Tiles' },
-  { id: 8, url: '/Products/Alomond.png', title: 'Almond - Vitrified Cool Roof', category: 'Vitrified Cool Roof Tiles' },
+  { id: 5, url: '/Products/Blue.webp', title: 'Blue - Vitrified Cool Roof', category: 'Vitrified Cool Roof Tiles' },
+  { id: 6, url: '/Products/IVORY-image1.webp', title: 'Ivory - Vitrified Cool Roof', category: 'Vitrified Cool Roof Tiles' },
+  { id: 7, url: '/Products/Pink.webp', title: 'Pink - Vitrified Cool Roof', category: 'Vitrified Cool Roof Tiles' },
+  { id: 8, url: '/Products/Alomond.webp', title: 'Almond - Vitrified Cool Roof', category: 'Vitrified Cool Roof Tiles' },
 
   // Ceramic Cool Roof Tiles
-  { id: 9, url: '/Products/Ceramic%20600x600%20Main%20Image.jpg', title: 'Ceramic Cool Roof Tile - Model 1', category: 'Ceramic Cool Roof Tiles' },
-  { id: 10, url: '/Products/Product%202%20Main%20Ceramic%20Cool%20Roof%20Tile%20600%20x600.jpg', title: 'Ceramic Cool Roof Tile - Model 2', category: 'Ceramic Cool Roof Tiles' },
-  { id: 11, url: '/Products/Ceramic%20Product%203%20main%20image%20600x600.jpg', title: 'Ceramic Cool Roof Tile - Model 3', category: 'Ceramic Cool Roof Tiles' },
+  { id: 9, url: '/Products/Ceramic%20600x600%20Main%20Image.webp', title: 'Ceramic Cool Roof Tile - Model 1', category: 'Ceramic Cool Roof Tiles' },
+  { id: 10, url: '/Products/Product%202%20Main%20Ceramic%20Cool%20Roof%20Tile%20600%20x600.webp', title: 'Ceramic Cool Roof Tile - Model 2', category: 'Ceramic Cool Roof Tiles' },
+  { id: 11, url: '/Products/Ceramic%20Product%203%20main%20image%20600x600.webp', title: 'Ceramic Cool Roof Tile - Model 3', category: 'Ceramic Cool Roof Tiles' },
 
   // Clay Tiles
-  { id: 12, url: '/Products/Clay%20Tile%20Main%20Product%20Image%20600x600.jpg', title: 'Clay Roof Tile - Model 1', category: 'Clay Tiles' },
+  { id: 12, url: '/Products/Clay%20Tile%20Main%20Product%20Image%20600x600.webp', title: 'Clay Roof Tile - Model 1', category: 'Clay Tiles' },
 ];
 
 const CATEGORIES = [

@@ -104,7 +104,7 @@ export const Catalog: React.FC = () => {
     <div className="container mx-auto px-4 py-8">
       {/* Breadcrumbs */}
       <div className="text-xs text-gray-500 mb-6 uppercase">
-        <Link to={`/${currentLocation.slug}`} className="hover:text-[#15508b]">Home</Link> / <span className="text-gray-900 font-bold">Cool Roof Tiles Catalog</span>
+        <Link to={currentLocation.slug === 'chennai' ? '/' : `/${currentLocation.slug}`} className="hover:text-[#15508b]">Home</Link> / <span className="text-gray-900 font-bold">Cool Roof Tiles Catalog</span>
       </div>
 
       <div className="flex flex-col lg:flex-row gap-12">
@@ -135,10 +135,10 @@ export const Catalog: React.FC = () => {
         {/* Product Grid */}
         <div className="flex-1">
           <div className="flex justify-between items-center mb-6 border-b pb-4">
-            <h1 className="text-2xl font-bold uppercase text-secondary">
+            <h2 className="text-2xl font-bold uppercase text-secondary">
               {activeCategory || 'All Products'} 
               <span className="text-gray-400 text-lg font-normal ml-2">({filteredProducts.length})</span>
-            </h1>
+            </h2>
             <select className="border-gray-300 rounded text-sm focus:ring-[#15508b] focus:border-[#15508b] p-2">
               <option>Sort by: Popular</option>
               <option>Newest First</option>

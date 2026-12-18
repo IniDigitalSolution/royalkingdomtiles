@@ -117,7 +117,7 @@ export const Footer: React.FC = () => {
 
             {/* Products Column */}
           <div>
-              <h4 className="text-white font-semibold mb-6">Products</h4>
+              <h3 className="text-white font-semibold mb-6">Products</h3>
               <ul className="space-y-3">
                 <li>
                   <Link to={productsPageLink} className="text-white/60 hover:text-white transition-colors text-sm">
@@ -154,7 +154,7 @@ export const Footer: React.FC = () => {
 
             {/* Applications Column */}
           {/* <div>
-              <h4 className="text-white font-semibold mb-6">Applications</h4>
+              <h3 className="text-white font-semibold mb-6">Applications</h3>
               <ul className="space-y-3">
                 <li>
                   <a href="#" className="text-white/60 hover:text-white transition-colors text-sm">
@@ -191,10 +191,10 @@ export const Footer: React.FC = () => {
 
             {/* Company Column */}
           <div>
-              <h4 className="text-white font-semibold mb-6">Company</h4>
+              <h3 className="text-white font-semibold mb-6">Company</h3>
               <ul className="space-y-3">
                 <li>
-                  <Link to={`/${currentLocation.slug}/about`} className="text-white/60 hover:text-white transition-colors text-sm">
+                  <Link to={isChennai ? '/about-cool-roof-tiles-dealer-chennai' : `/${currentLocation.slug}/about`} className="text-white/60 hover:text-white transition-colors text-sm">
                     About Us
                   </Link>
                 </li>
@@ -218,10 +218,10 @@ export const Footer: React.FC = () => {
 
             {/* Quick Links Column */}
           <div>
-              <h4 className="text-white font-semibold mb-6">Quick Links</h4>
+              <h3 className="text-white font-semibold mb-6">Quick Links</h3>
               <ul className="space-y-3">
                 <li>
-                  <Link to={`/${currentLocation.slug}/gallery`} className="text-white/60 hover:text-white transition-colors text-sm">
+                  <Link to={isChennai ? '/cool-roof-tiles-gallery-chennai' : `/${currentLocation.slug}/gallery`} className="text-white/60 hover:text-white transition-colors text-sm">
                     Gallery
                   </Link>
                 </li>
@@ -306,10 +306,10 @@ export const Footer: React.FC = () => {
         {/* Copyright Bar */}
         <div className="bg-[#5a5a5a] py-4 pb-8">
           <div className="container mx-auto px-4">
-            <div className="flex flex-col md:flex-row items-center justify-center gap-4 text-xs text-white/50">
+            <div className="flex flex-col md:flex-row items-center justify-center gap-4 text-xs text-white/80">
               <span>© {new Date().getFullYear()} Royal Kingdom Tiles. All Rights Reserved. Owner: {BUSINESS_INFO.ownerName}</span>
               <span className="hidden md:inline">|</span>
-              <span>Developed by <a href="https://inidigitalsolution.in/" target="_blank" rel="noopener noreferrer" className="hover:text-white transition-colors">Ini Digital Solution</a></span>
+              <a href="https://www.inidigitalsolutions.com/" target="_blank" rel="noopener" className="inline-flex items-center gap-2 hover:text-white transition-colors">Website made by <img src="/ini-digital-solutions-logo.png" alt="Ini Digital Solutions" width={99} height={30} loading="lazy" className="h-6 w-auto" /></a>
             </div>
           </div>
         </div>

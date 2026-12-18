@@ -27,13 +27,13 @@ export const AboutUs: React.FC = () => {
           <div className="grid md:grid-cols-2 gap-12 items-center">
             <div>
               <img
-                src="/Cool_Roof_Tiles_Showroom_in_Chennai.png"
+                src="/Supply_Company.webp"
                 alt="Our Store"
                 className="w-full h-auto rounded-lg shadow-lg"
                 onError={(e) => {
                   const target = e.target as HTMLImageElement;
                   target.onerror = null;
-                  target.src = '/Supply_Company.png';
+                  target.src = '/Supply_Company.webp';
                 }}
               />
             </div>

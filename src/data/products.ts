@@ -15,20 +15,20 @@ const APPLICATIONS = ['Terrace', 'Roof', 'Commercial Building', 'Residential', '
 const COLLECTIONS = ['Silver Plus', 'Gold', 'Elite Silver', 'Elite Gold', 'Cool Roof SRI Tiles'];
 
 // Static asset paths (URL-encoded for spaces)
-const IMG_SILVER_PLUS = '/Products/Cool_Roof_Tiles_in_Chennai_Sliver.jpg';
-const IMG_GOLD = '/Products/Cooling_Tiles_Price_in_Chennai-GOLD.jpg';
-const IMG_ELITE_SILVER = '/Products/Cooling_Roof_Tiles_in_Chennai-Elite%20Sliver.jpg';
-const IMG_ELITE_GOLD = '/Products/White_Cooling_Roof_Tiles_in_Chennai-Elite%20Gold.jpg';
+const IMG_SILVER_PLUS = '/Products/Cool_Roof_Tiles_in_Chennai_Sliver.webp';
+const IMG_GOLD = '/Products/Cooling_Tiles_Price_in_Chennai-GOLD.webp';
+const IMG_ELITE_SILVER = '/Products/Cooling_Roof_Tiles_in_Chennai-Elite%20Sliver.webp';
+const IMG_ELITE_GOLD = '/Products/White_Cooling_Roof_Tiles_in_Chennai-Elite%20Gold.webp';
 
-const IMG_CERAMIC_MAIN_1 = '/Products/Ceramic%20600x600%20Main%20Image.jpg';
-const IMG_CERAMIC_PREVIEW_1 = '/Products/Ceramic%20Preview%20Image%20300%20x%20300.jpg';
-const IMG_CERAMIC_MAIN_2 = '/Products/Product%202%20Main%20Ceramic%20Cool%20Roof%20Tile%20600%20x600.jpg';
-const IMG_CERAMIC_PREVIEW_2 = '/Products/Product%202%20Ceramic%20Cool%20Roof%20Tile%20300%20x300.jpg';
-const IMG_CERAMIC_MAIN_3 = '/Products/Ceramic%20Product%203%20main%20image%20600x600.jpg';
-const IMG_CERAMIC_PREVIEW_3 = '/Products/Ceramic%20product%203%20preview%20300x300.jpg';
+const IMG_CERAMIC_MAIN_1 = '/Products/Ceramic%20600x600%20Main%20Image.webp';
+const IMG_CERAMIC_PREVIEW_1 = '/Products/Ceramic%20Preview%20Image%20300%20x%20300.webp';
+const IMG_CERAMIC_MAIN_2 = '/Products/Product%202%20Main%20Ceramic%20Cool%20Roof%20Tile%20600%20x600.webp';
+const IMG_CERAMIC_PREVIEW_2 = '/Products/Product%202%20Ceramic%20Cool%20Roof%20Tile%20300%20x300.webp';
+const IMG_CERAMIC_MAIN_3 = '/Products/Ceramic%20Product%203%20main%20image%20600x600.webp';
+const IMG_CERAMIC_PREVIEW_3 = '/Products/Ceramic%20product%203%20preview%20300x300.webp';
 
-const IMG_CLAY_MAIN = '/Products/Clay%20Tile%20Main%20Product%20Image%20600x600.jpg';
-const IMG_CLAY_PREVIEW = '/Products/Clay%20Tiles%20Preview%20Image%20300x300.jpg';
+const IMG_CLAY_MAIN = '/Products/Clay%20Tile%20Main%20Product%20Image%20600x600.webp';
+const IMG_CLAY_PREVIEW = '/Products/Clay%20Tiles%20Preview%20Image%20300x300.webp';
 
 // Cool Roof Tiles - 4 Main Products (mapped to actual assets)
 const COOL_ROOF_TILES_PRODUCTS: Product[] = [
@@ -158,7 +158,7 @@ const OTHER_PRODUCTS: Product[] = [
     slug: 'vitrified-blue',
     name: 'Vitrified Cool Roof Tile - Blue',
     sku: 'RK-VIT-001',
-    images: ['/Products/Blue.png'],
+    images: ['/Products/Blue.webp'],
     category: 'Vitrified Cool Roof Tiles',
     application: ['Terrace', 'Parking & Exterior Floor'],
     collection: 'Cool Roof SRI Tiles',
@@ -172,7 +172,7 @@ const OTHER_PRODUCTS: Product[] = [
     slug: 'vitrified-ivory',
     name: 'Vitrified Cool Roof Tile - Ivory',
     sku: 'RK-VIT-002',
-    images: ['/Products/IVORY-image1.png'],
+    images: ['/Products/IVORY-image1.webp'],
     category: 'Vitrified Cool Roof Tiles',
     application: ['Terrace', 'Parking & Exterior Floor'],
     collection: 'Cool Roof SRI Tiles',
@@ -186,7 +186,7 @@ const OTHER_PRODUCTS: Product[] = [
     slug: 'vitrified-pink',
     name: 'Vitrified Cool Roof Tile - Pink',
     sku: 'RK-VIT-003',
-    images: ['/Products/Pink.png'],
+    images: ['/Products/Pink.webp'],
     category: 'Vitrified Cool Roof Tiles',
     application: ['Terrace', 'Parking & Exterior Floor'],
     collection: 'Cool Roof SRI Tiles',
@@ -200,7 +200,7 @@ const OTHER_PRODUCTS: Product[] = [
     slug: 'vitrified-almond',
     name: 'Vitrified Cool Roof Tile - Almond',
     sku: 'RK-VIT-004',
-    images: ['/Products/Alomond.png'],
+    images: ['/Products/Alomond.webp'],
     category: 'Vitrified Cool Roof Tiles',
     application: ['Terrace', 'Parking & Exterior Floor'],
     collection: 'Cool Roof SRI Tiles',
@@ -214,7 +214,7 @@ const OTHER_PRODUCTS: Product[] = [
     slug: 'premium-rough-grout-1',
     name: 'Premium Rough Grout',
     sku: 'RK-GRT-001',
-    images: ['/Home%20Page%20Category/Rough_Grout_in%20_Chennai.png'],
+    images: ['/Home%20Page%20Category/Rough_Grout_in%20_Chennai.webp'],
     category: 'Premium Rough Grout',
     application: ['Residential', 'Commercial Building'],
     collection: 'Accessories',
@@ -228,7 +228,7 @@ const OTHER_PRODUCTS: Product[] = [
     slug: 'waterproofing-solution-1',
     name: 'Waterproofing Solution (Grout Admixture)',
     sku: 'RK-WP-001',
-    images: ['/Home%20Page%20Category/Waterproofing_Solution_in%20_Chennai.png'],
+    images: ['/Home%20Page%20Category/Waterproofing_Solution_in%20_Chennai.webp'],
     category: 'Waterproofing Solution (Grout Admixture)',
     application: ['Terrace', 'Roof', 'Balcony'],
     collection: 'Accessories',

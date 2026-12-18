@@ -44,10 +44,10 @@ export interface FeaturedProduct {
 }
 
 // Static asset paths (URL-encoded for spaces) mapped to real product images
-const FP_IMG_SILVER_PLUS = '/Products/Cool_Roof_Tiles_in_Chennai_Sliver.jpg';
-const FP_IMG_GOLD = '/Products/Cooling_Tiles_Price_in_Chennai-GOLD.jpg';
-const FP_IMG_ELITE_SILVER = '/Products/Cooling_Roof_Tiles_in_Chennai-Elite%20Sliver.jpg';
-const FP_IMG_ELITE_GOLD = '/Products/White_Cooling_Roof_Tiles_in_Chennai-Elite%20Gold.jpg';
+const FP_IMG_SILVER_PLUS = '/Products/Cool_Roof_Tiles_in_Chennai_Sliver.webp';
+const FP_IMG_GOLD = '/Products/Cooling_Tiles_Price_in_Chennai-GOLD.webp';
+const FP_IMG_ELITE_SILVER = '/Products/Cooling_Roof_Tiles_in_Chennai-Elite%20Sliver.webp';
+const FP_IMG_ELITE_GOLD = '/Products/White_Cooling_Roof_Tiles_in_Chennai-Elite%20Gold.webp';
 
 export const FEATURED_PRODUCTS: FeaturedProduct[] = [
   {

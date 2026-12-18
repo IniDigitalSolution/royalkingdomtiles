@@ -87,7 +87,7 @@ export const DesignCategories: React.FC = () => {
           {DESIGN_CATEGORIES.map((design) => (
             <Link
               key={design.id}
-              to={`/${currentLocation.slug}/tiles?category=${design.category}`}
+              to={currentLocation.slug === 'chennai' ? `/roof-tiles-products-chennai?category=${design.category}` : `/${currentLocation.slug}/tiles?category=${design.category}`}
               className="group relative overflow-hidden rounded-lg shadow-md hover:shadow-xl transition-all duration-300"
             >
               <div className="aspect-[4/3] overflow-hidden">

@@ -151,7 +151,7 @@ export const Testimonials: React.FC = () => {
 
                 {/* Name and Location */}
                 <div>
-                  <h4 className="font-bold text-secondary text-base">{testimonial.name}</h4>
+                  <p className="font-bold text-secondary text-base">{testimonial.name}</p>
                   <p className="text-gray-500 text-sm">{testimonial.location}</p>
                 </div>
               </div>

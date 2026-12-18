@@ -1,4 +1,5 @@
 import React, { useState, useEffect, useRef } from 'react';
+import { getChennaiSeoProductUrl } from '../utils/seoLinks';
 import { Link } from 'react-router-dom';
 import { useLocationData } from '../context/LocationContext';
 import { Button } from '../components/ui/Button';
@@ -8,25 +9,25 @@ import { Testimonials } from '../components/testimonials/Testimonials';
 // Hero slides base data for the main slider - Kajaria style
 const heroSlidesBase = [
   {
-    image: '/Home Page Slide/Cool_Roof_Tiles_Dealer_in_Chennai_1.jpeg',
+    image: '/Home Page Slide/Cool_Roof_Tiles_Dealer_in_Chennai_1.webp',
     title: 'Where Quality\nMeets Innovation',
     subtitle: '90% heat reflection, 100% waterproof. Built to endure, designed to impress.',
     productSlug: 'elite-gold'
   },
   {
-    image: '/Home Page Slide/Cooling_Roof_Tiles_in_Chennai_2.jpg',
+    image: '/Home Page Slide/Cooling_Roof_Tiles_in_Chennai_2.webp',
     title: 'Beauty That Lasts\nBeyond Seasons',
     subtitle: 'Our cool roof tiles bring lasting beauty and comfort to every season.',
     productSlug: 'elite-silver'
   },
   {
-    image: '/Home Page Slide/Ceramic_Cool_Roof_Tiles_in_Chennai_3.jpg',
+    image: '/Home Page Slide/Ceramic_Cool_Roof_Tiles_in_Chennai_3.webp',
     title: 'Beat the Heat\nStay Cool',
     subtitle: 'Premium cool roof tiles that reduce indoor temperature by 10-15°C. Energy efficient, eco-friendly solutions for your home.',
     productSlug: 'silver-plus'
   },
   {
-    image: '/Home Page Slide/Clay_Roof_Tiles_in_Chennai_4.jpg',
+    image: '/Home Page Slide/Clay_Roof_Tiles_in_Chennai_4.webp',
     title: 'Shaping Dreams\nInto Living Spaces',
     subtitle: 'Advanced dual-layer technology for maximum heat reflection and waterproof protection.',
     productSlug: 'gold'
@@ -53,7 +54,7 @@ export const Home: React.FC = () => {
   // Create heroSlides with dynamic location links
   const heroSlides = heroSlidesBase.map(slide => ({
     ...slide,
-    link: `/${currentLocation.slug}/products/${slide.productSlug}`
+    link: (currentLocation.slug === 'chennai' && getChennaiSeoProductUrl(slide.productSlug)) || `/${currentLocation.slug}/products/${slide.productSlug}`
   }));
 
   // Prefetch the next hero image so slide transitions feel instant without downloading all slides up-front.
@@ -101,6 +102,7 @@ export const Home: React.FC = () => {
         */}
         <div className="relative w-full aspect-video md:aspect-auto md:min-h-screen overflow-hidden">
           {/* Hero Slides */}
+          <h1 className="sr-only">Cool Roof Tiles and Cooling Tiles in Chennai</h1>
           {heroSlides.map((slide, index) => (
           <div
             key={index}
@@ -182,7 +184,7 @@ export const Home: React.FC = () => {
         <section 
           className="py-2 md:py-12 relative mt-4 md:mt-8"
         style={{ 
-          backgroundImage: 'url(/image.png)',
+          backgroundImage: 'url(/image.webp)',
           backgroundSize: 'cover',
           backgroundPosition: 'center',
           backgroundRepeat: 'no-repeat'
@@ -191,7 +193,7 @@ export const Home: React.FC = () => {
         <div className="container mx-auto px-4">
         <div className="text-center mb-12 animate-fade-in-up">
             <h2 className="text-4xl md:text-5xl font-medium text-secondary mb-6">Discover Tiles by Category</h2>
-            <p className="text-gray-500 max-w-3xl mx-auto text-lg leading-relaxed">
+            <p className="text-gray-600 max-w-3xl mx-auto text-lg leading-relaxed">
             Royal Kingdom offers advanced cool roof tiles, terracotta tiles, ceramic and vitrified roofing solutions, along with premium tile grout and anti-leakage oil (grout admixture) for superior durability, heat resistance, and long-lasting performance.
           </p>
         </div>
@@ -199,12 +201,12 @@ export const Home: React.FC = () => {
           {/* Category Grid - Kajaria Style */}
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
           {[
-              { id: 1, title: 'Advanced Cool Roof Tiles', image: '/Home Page Category/Cooling_Roof_Tiles_in_Chennai.png', category: 'Advanced Cool Roof Tiles' },
-              { id: 2, title: 'Terracotta Tiles', image: '/Home Page Category/Terracotta_Roof_Tiles_in_Chennai.png', category: 'Terracotta Tiles' },
-              { id: 3, title: 'Ceramic Cool Roof Tiles', image: '/Home Page Category/Ceramic_Roof_Tiles_in_Chennai.png', category: 'Ceramic Cool Roof Tiles' },
-              { id: 4, title: 'Vitrified Cool Roof Tiles', image: '/Home Page Category/Vitrified_Cool_Roof_Tiles _in _Chennai.png', category: 'Vitrified Cool Roof Tiles' },
-              { id: 5, title: 'Premium Tile Grout', image: '/Home Page Collection/_Cool_Roof_Tiles_Premium_Grout.png', category: 'Premium Tile Grout' },
-              { id: 6, title: 'Anti-Leakage Oil', image: '/Home Page Collection/Waterproofing_Admixture.png', category: 'Anti-Leakage Oil (Waterproofing Solution)' }
+              { id: 1, title: 'Advanced Cool Roof Tiles', image: '/Home Page Category/Cooling_Roof_Tiles_in_Chennai.webp', category: 'Advanced Cool Roof Tiles' },
+              { id: 2, title: 'Terracotta Tiles', image: '/Home Page Category/Terracotta_Roof_Tiles_in_Chennai.webp', category: 'Terracotta Tiles' },
+              { id: 3, title: 'Ceramic Cool Roof Tiles', image: '/Home Page Category/Ceramic_Roof_Tiles_in_Chennai.webp', category: 'Ceramic Cool Roof Tiles' },
+              { id: 4, title: 'Vitrified Cool Roof Tiles', image: '/Home Page Category/Vitrified_Cool_Roof_Tiles _in _Chennai.webp', category: 'Vitrified Cool Roof Tiles' },
+              { id: 5, title: 'Premium Tile Grout', image: '/Home Page Collection/_Cool_Roof_Tiles_Premium_Grout.webp', category: 'Premium Tile Grout' },
+              { id: 6, title: 'Anti-Leakage Oil', image: '/Home Page Collection/Waterproofing_Admixture.webp', category: 'Anti-Leakage Oil (Waterproofing Solution)' }
           ].map((cat, index) => (
               <Link 
                 key={cat.id} 
@@ -234,7 +236,7 @@ export const Home: React.FC = () => {
        <section className="py-7 bg-gray-light bg-[#f0f2ef]">
           <div className="text-center mb-12 px-4 animate-fade-in-up">
             <h2 className="text-4xl md:text-5xl font-medium text-secondary mb-6">Our Collections</h2>
-            <p className="text-gray-500 max-w-3xl mx-auto text-lg leading-relaxed">
+            <p className="text-gray-600 max-w-3xl mx-auto text-lg leading-relaxed">
               A thoughtfully designed range of cool roof, terracotta, ceramic, and vitrified tiles for cooler, stronger, and more stylish terraces.
             </p>
           </div>
@@ -268,12 +270,12 @@ export const Home: React.FC = () => {
             style={{ scrollbarWidth: 'none', msOverflowStyle: 'none' }}
           >
             {[
-              { id: 1, title: 'Clay Roof Tiles', image: '/Home Page Collection/Clay_Roof_Tiles.png' },
-              { id: 2, title: 'Cool Roof Tiles', image: '/Home Page Collection/Cool_Roof_Tiles.png' },
-              { id: 3, title: 'Vitrified Cool Roof Tiles', image: '/Home Page Collection/Vitrified_Cool_Roof_Tiles.png' },
-              { id: 4, title: 'Ceramic Cool Roof Tiles', image: '/Home Page Collection/Ceramic_Cool_Roof_Tiles.png' },
-              { id: 5, title: 'Cool Roof Tiles Premium Grout', image: '/Home Page Collection/_Cool_Roof_Tiles_Premium_Grout.png' },
-              { id: 6, title: 'Waterproofing Admixture', image: '/Home Page Collection/Waterproofing_Admixture.png' },
+              { id: 1, title: 'Clay Roof Tiles', image: '/Home Page Collection/Clay_Roof_Tiles.webp' },
+              { id: 2, title: 'Cool Roof Tiles', image: '/Home Page Collection/Cool_Roof_Tiles.webp' },
+              { id: 3, title: 'Vitrified Cool Roof Tiles', image: '/Home Page Collection/Vitrified_Cool_Roof_Tiles.webp' },
+              { id: 4, title: 'Ceramic Cool Roof Tiles', image: '/Home Page Collection/Ceramic_Cool_Roof_Tiles.webp' },
+              { id: 5, title: 'Cool Roof Tiles Premium Grout', image: '/Home Page Collection/_Cool_Roof_Tiles_Premium_Grout.webp' },
+              { id: 6, title: 'Waterproofing Admixture', image: '/Home Page Collection/Waterproofing_Admixture.webp' },
             ].map((collection) => (
               <Link
                 key={collection.id}
@@ -300,10 +302,10 @@ export const Home: React.FC = () => {
 
           {/* Pagination Dots */}
           <div className="flex justify-center gap-2 mt-10">
-            <button className="w-2 h-2 bg-gray-300 rounded-full"></button>
-            <button className="w-2 h-2 bg-gray-300 rounded-full"></button>
-            <button className="w-6 h-2 bg-secondary rounded-full"></button>
-            <button className="w-2 h-2 bg-gray-300 rounded-full"></button>
+            <span aria-hidden="true" className="w-2 h-2 bg-gray-300 rounded-full"></span>
+            <span aria-hidden="true" className="w-2 h-2 bg-gray-300 rounded-full"></span>
+            <span aria-hidden="true" className="w-6 h-2 bg-secondary rounded-full"></span>
+            <span aria-hidden="true" className="w-2 h-2 bg-gray-300 rounded-full"></span>
           </div>
         </div>
       </section>
@@ -347,13 +349,13 @@ export const Home: React.FC = () => {
             <div className="lg:w-1/2 animate-slide-in-right">
               <div className="relative rounded-tl-[100px] overflow-hidden shine-effect">
                 <img 
-                  src="/Cool_Roof_Tiles_Showroom_in_Chennai.png" 
+                  src="/Supply_Company.webp" 
                   alt="Royal Kingdom - Chennai's No.1 Cool Roof Tiles Supply Company"
                   className="w-full h-[350px] md:h-[500px] object-cover"
                   onError={(e) => { 
                     const target = e.target as HTMLImageElement; 
                     target.onerror = null; 
-                    target.src = '/Supply_Company.png'; 
+                    target.src = '/Supply_Company.webp'; 
                   }}
                 />
                 {/* Stats Grid Overlay */}
@@ -387,7 +389,7 @@ export const Home: React.FC = () => {
       <section 
         className="py-16 md:py-20"
         style={{ 
-          backgroundImage: 'url(/image.png)',
+          backgroundImage: 'url(/image.webp)',
           backgroundSize: 'cover',
           backgroundPosition: 'center'
         }}
@@ -433,7 +435,7 @@ export const Home: React.FC = () => {
               />
               {/* Play Button Overlay */}
               <div className="absolute inset-0 flex items-center justify-center bg-black/30">
-                <button className="w-16 h-16 md:w-20 md:h-20 bg-white/90 hover:bg-white rounded-full flex items-center justify-center shadow-lg transition-all hover:scale-125 animate-pulse-slow">
+                <button aria-label="Play gallery" className="w-16 h-16 md:w-20 md:h-20 bg-white/90 hover:bg-white rounded-full flex items-center justify-center shadow-lg transition-all hover:scale-125 animate-pulse-slow">
                   <svg xmlns="http://www.w3.org/2000/svg" className="h-8 w-8 md:h-10 md:w-10 text-secondary ml-1" fill="currentColor" viewBox="0 0 24 24">
                     <path d="M8 5v14l11-7z"/>
                   </svg>
@@ -511,7 +513,7 @@ export const Home: React.FC = () => {
               </a>
               
               <Link 
-                to={`/${currentLocation.slug}/contact`}
+                to={currentLocation.slug === 'chennai' ? '/contact-cool-roof-tiles-dealer-chennai' : `/${currentLocation.slug}/contact`}
                 className="inline-flex items-center gap-3 border-2 border-white text-white px-8 py-4 rounded-sm font-semibold uppercase tracking-wider hover:bg-white hover:text-[#15508b] transition-colors"
               >
                 <svg xmlns="http://www.w3.org/2000/svg" className="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">

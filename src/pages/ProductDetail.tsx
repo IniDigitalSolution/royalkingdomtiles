@@ -34,8 +34,8 @@ export const ProductDetail: React.FC<{ forcedSlug?: string }> = ({ forcedSlug })
     <div className="container mx-auto px-4 py-8">
        {/* Breadcrumbs */}
        <div className="text-xs text-gray-500 mb-8 uppercase">
-        <Link to={`/${currentLocation.slug}`} className="hover:text-[#15508b]">Home</Link> / 
-        <Link to={`/${currentLocation.slug}/tiles`} className="hover:text-[#15508b] mx-1">Tiles</Link> / 
+        <Link to={currentLocation.slug === 'chennai' ? '/' : `/${currentLocation.slug}`} className="hover:text-[#15508b]">Home</Link> / 
+        <Link to={currentLocation.slug === 'chennai' ? '/roof-tiles-products-chennai' : `/${currentLocation.slug}/tiles`} className="hover:text-[#15508b] mx-1">Tiles</Link> / 
         <span className="text-gray-900 font-bold ml-1">{product.name}</span>
       </div>
 

@@ -36,6 +36,7 @@ export default defineConfig(({ mode }) => {
             vitrifiedAlmond: path.resolve(__dirname, 'vitrified-cool-roof-tile-almond-chennai.html'),
             groutTerrace: path.resolve(__dirname, 'terrace-premium-rough-grout-chennai.html'),
             waterproofAdmix: path.resolve(__dirname, 'waterproofing-grout-admixture-chennai.html'),
+            whereToBuyChennai: path.resolve(__dirname, 'where-to-buy-chennai.html'),
           },
         },
       },
