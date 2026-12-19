@@ -309,7 +309,7 @@ export const Footer: React.FC = () => {
             <div className="flex flex-col md:flex-row items-center justify-center gap-4 text-xs text-white/80">
               <span>© {new Date().getFullYear()} Royal Kingdom Tiles. All Rights Reserved. Owner: {BUSINESS_INFO.ownerName}</span>
               <span className="hidden md:inline">|</span>
-              <a href="https://www.inidigitalsolutions.com/" target="_blank" rel="noopener" className="inline-flex items-center gap-2 hover:text-white transition-colors">Website made by <img src="/ini-digital-solutions-logo.png" alt="Ini Digital Solutions" width={99} height={30} loading="lazy" className="h-6 w-auto" /></a>
+              <a href="https://www.inidigitalsolutions.com/?utm_source=royalkingdomtiles.com&utm_medium=footer_credit&utm_campaign=client_site" target="_blank" rel="noopener" className="inline-flex items-center gap-2 hover:text-white transition-colors">Website made by <img src="/ini-digital-solutions-logo.png" alt="Ini Digital Solutions" width={99} height={30} loading="lazy" className="h-6 w-auto" /></a>
             </div>
           </div>
         </div>
