@@ -439,33 +439,7 @@ export const SEO: React.FC<SEOProps> = ({
           reviewBody: 'Best quality tiles at affordable price. Installation was quick and professional.',
           reviewRating: { '@type': 'Rating', ratingValue: '5', bestRating: '5' }
         }
-      ],
-      hasOfferCatalog: {
-        '@type': 'OfferCatalog',
-        name: 'Cool Roof Tiles Collection',
-        itemListElement: [
-          {
-            '@type': 'Offer',
-            itemOffered: { '@type': 'Product', name: 'Silver Plus Cool Roof Tiles', description: 'Advanced dual layer heat reflective tiles' }
-          },
-          {
-            '@type': 'Offer',
-            itemOffered: { '@type': 'Product', name: 'Gold Cool Roof Tiles', description: 'Premium waterproof tiles with 90% heat reflection' }
-          },
-          {
-            '@type': 'Offer',
-            itemOffered: { '@type': 'Product', name: 'Elite Silver Cool Roof Tiles', description: 'Ultra-premium heat resistant tiles' }
-          },
-          {
-            '@type': 'Offer',
-            itemOffered: { '@type': 'Product', name: 'Elite Gold Cool Roof Tiles', description: 'Top-tier thermal insulation tiles' }
-          },
-          {
-            '@type': 'Offer',
-            itemOffered: { '@type': 'Product', name: 'Economy Cool Roof Tiles', description: 'Budget-friendly cooling tiles' }
-          }
-        ]
-      }
+      ]
     };
     structuredDataArray.push(localBusinessSchema);
 

@@ -42,6 +42,176 @@
   ],
   "redirects": [
     {
+      "source": "/Home%20Page%20Category/Ceramic_Roof_Tiles_in_Chennai.png",
+      "destination": "/Home%20Page%20Category/Ceramic_Roof_Tiles_in_Chennai.webp",
+      "statusCode": 301
+    },
+    {
+      "source": "/Home%20Page%20Category/Cooling_Roof_Tiles_in_Chennai.png",
+      "destination": "/Home%20Page%20Category/Cooling_Roof_Tiles_in_Chennai.webp",
+      "statusCode": 301
+    },
+    {
+      "source": "/Home%20Page%20Category/Rough_Grout_in%20_Chennai.png",
+      "destination": "/Home%20Page%20Category/Rough_Grout_in%20_Chennai.webp",
+      "statusCode": 301
+    },
+    {
+      "source": "/Home%20Page%20Category/Terracotta_Roof_Tiles_in_Chennai.png",
+      "destination": "/Home%20Page%20Category/Terracotta_Roof_Tiles_in_Chennai.webp",
+      "statusCode": 301
+    },
+    {
+      "source": "/Home%20Page%20Category/Vitrified_Cool_Roof_Tiles%20_in%20_Chennai.png",
+      "destination": "/Home%20Page%20Category/Vitrified_Cool_Roof_Tiles%20_in%20_Chennai.webp",
+      "statusCode": 301
+    },
+    {
+      "source": "/Home%20Page%20Category/Waterproofing_Solution_in%20_Chennai.png",
+      "destination": "/Home%20Page%20Category/Waterproofing_Solution_in%20_Chennai.webp",
+      "statusCode": 301
+    },
+    {
+      "source": "/Home%20Page%20Collection/Ceramic_Cool_Roof_Tiles.png",
+      "destination": "/Home%20Page%20Collection/Ceramic_Cool_Roof_Tiles.webp",
+      "statusCode": 301
+    },
+    {
+      "source": "/Home%20Page%20Collection/Clay_Roof_Tiles.png",
+      "destination": "/Home%20Page%20Collection/Clay_Roof_Tiles.webp",
+      "statusCode": 301
+    },
+    {
+      "source": "/Home%20Page%20Collection/Cool_Roof_Tiles.png",
+      "destination": "/Home%20Page%20Collection/Cool_Roof_Tiles.webp",
+      "statusCode": 301
+    },
+    {
+      "source": "/Home%20Page%20Collection/Vitrified_Cool_Roof_Tiles.png",
+      "destination": "/Home%20Page%20Collection/Vitrified_Cool_Roof_Tiles.webp",
+      "statusCode": 301
+    },
+    {
+      "source": "/Home%20Page%20Collection/Waterproofing_Admixture.png",
+      "destination": "/Home%20Page%20Collection/Waterproofing_Admixture.webp",
+      "statusCode": 301
+    },
+    {
+      "source": "/Home%20Page%20Collection/_Cool_Roof_Tiles_Premium_Grout.png",
+      "destination": "/Home%20Page%20Collection/_Cool_Roof_Tiles_Premium_Grout.webp",
+      "statusCode": 301
+    },
+    {
+      "source": "/Home%20Page%20Slide/Ceramic_Cool_Roof_Tiles_in_Chennai_3.jpg",
+      "destination": "/Home%20Page%20Slide/Ceramic_Cool_Roof_Tiles_in_Chennai_3.webp",
+      "statusCode": 301
+    },
+    {
+      "source": "/Home%20Page%20Slide/Clay_Roof_Tiles_in_Chennai_4.jpg",
+      "destination": "/Home%20Page%20Slide/Clay_Roof_Tiles_in_Chennai_4.webp",
+      "statusCode": 301
+    },
+    {
+      "source": "/Home%20Page%20Slide/Cool_Roof_Tiles_Dealer_in_Chennai_1.jpeg",
+      "destination": "/Home%20Page%20Slide/Cool_Roof_Tiles_Dealer_in_Chennai_1.webp",
+      "statusCode": 301
+    },
+    {
+      "source": "/Home%20Page%20Slide/Cooling_Roof_Tiles_in_Chennai_2.jpg",
+      "destination": "/Home%20Page%20Slide/Cooling_Roof_Tiles_in_Chennai_2.webp",
+      "statusCode": 301
+    },
+    {
+      "source": "/Products/Alomond.png",
+      "destination": "/Products/Alomond.webp",
+      "statusCode": 301
+    },
+    {
+      "source": "/Products/Blue.png",
+      "destination": "/Products/Blue.webp",
+      "statusCode": 301
+    },
+    {
+      "source": "/Products/Ceramic%20600x600%20Main%20Image.jpg",
+      "destination": "/Products/Ceramic%20600x600%20Main%20Image.webp",
+      "statusCode": 301
+    },
+    {
+      "source": "/Products/Ceramic%20Preview%20Image%20300%20x%20300.jpg",
+      "destination": "/Products/Ceramic%20Preview%20Image%20300%20x%20300.webp",
+      "statusCode": 301
+    },
+    {
+      "source": "/Products/Ceramic%20Product%203%20main%20image%20600x600.jpg",
+      "destination": "/Products/Ceramic%20Product%203%20main%20image%20600x600.webp",
+      "statusCode": 301
+    },
+    {
+      "source": "/Products/Ceramic%20product%203%20preview%20300x300.jpg",
+      "destination": "/Products/Ceramic%20product%203%20preview%20300x300.webp",
+      "statusCode": 301
+    },
+    {
+      "source": "/Products/Clay%20Tile%20Main%20Product%20Image%20600x600.jpg",
+      "destination": "/Products/Clay%20Tile%20Main%20Product%20Image%20600x600.webp",
+      "statusCode": 301
+    },
+    {
+      "source": "/Products/Clay%20Tiles%20Preview%20Image%20300x300.jpg",
+      "destination": "/Products/Clay%20Tiles%20Preview%20Image%20300x300.webp",
+      "statusCode": 301
+    },
+    {
+      "source": "/Products/Cool_Roof_Tiles_in_Chennai_Sliver.jpg",
+      "destination": "/Products/Cool_Roof_Tiles_in_Chennai_Sliver.webp",
+      "statusCode": 301
+    },
+    {
+      "source": "/Products/Cooling_Roof_Tiles_in_Chennai-Elite%20Sliver.jpg",
+      "destination": "/Products/Cooling_Roof_Tiles_in_Chennai-Elite%20Sliver.webp",
+      "statusCode": 301
+    },
+    {
+      "source": "/Products/Cooling_Tiles_Price_in_Chennai-GOLD.jpg",
+      "destination": "/Products/Cooling_Tiles_Price_in_Chennai-GOLD.webp",
+      "statusCode": 301
+    },
+    {
+      "source": "/Products/IVORY-image1.png",
+      "destination": "/Products/IVORY-image1.webp",
+      "statusCode": 301
+    },
+    {
+      "source": "/Products/Pink.png",
+      "destination": "/Products/Pink.webp",
+      "statusCode": 301
+    },
+    {
+      "source": "/Products/Product%202%20Ceramic%20Cool%20Roof%20Tile%20300%20x300.jpg",
+      "destination": "/Products/Product%202%20Ceramic%20Cool%20Roof%20Tile%20300%20x300.webp",
+      "statusCode": 301
+    },
+    {
+      "source": "/Products/Product%202%20Main%20Ceramic%20Cool%20Roof%20Tile%20600%20x600.jpg",
+      "destination": "/Products/Product%202%20Main%20Ceramic%20Cool%20Roof%20Tile%20600%20x600.webp",
+      "statusCode": 301
+    },
+    {
+      "source": "/Products/White_Cooling_Roof_Tiles_in_Chennai-Elite%20Gold.jpg",
+      "destination": "/Products/White_Cooling_Roof_Tiles_in_Chennai-Elite%20Gold.webp",
+      "statusCode": 301
+    },
+    {
+      "source": "/Supply_Company.png",
+      "destination": "/Supply_Company.webp",
+      "statusCode": 301
+    },
+    {
+      "source": "/image.png",
+      "destination": "/image.webp",
+      "statusCode": 301
+    },
+    {
       "source": "/chennai/contact",
       "destination": "/contact-cool-roof-tiles-dealer-chennai",
       "statusCode": 301
